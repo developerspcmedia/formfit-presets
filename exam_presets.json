@@ -465,7 +465,8 @@
       "isCustom": false,
       "lastVerified": "2026-12",
       "officialUrl": "https://nta.nic.in"
-    },  {
+    }, 
+    {
       "id": "neet_thumb_impression",
       "name": "NEET Fingers & Thumb Impression",
       "category": "THUMB_IMPRESSION",
@@ -479,6 +480,6 @@
       "isCustom": false,
       "lastVerified": "2026-12",
       "officialUrl": "https://nta.nic.in"
-    }
+    },
   ]
 }
