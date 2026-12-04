@@ -453,21 +453,6 @@
       "officialUrl": "https://nta.nic.in"
     },  
     {
-      "id": "neet_signature",
-      "name": "NEET Signature",
-      "category": "PHOTO",
-      "widthPx": 413,
-      "heightPx": 177,
-      "minKb": 4,
-      "maxKb": 30,
-      "defaultDpi": 300,
-      "note": "3.5 × 1.5 cm • Black ink on white paper • No capitals",
-      "isSignature": true,
-      "isCustom": false,
-      "lastVerified": "2026-12",
-      "officialUrl": "https://nta.nic.in"
-    }, 
-    {
       "id": "neet_thumb_impression",
       "name": "NEET Fingers & Thumb Impression",
       "category": "PHOTO",
