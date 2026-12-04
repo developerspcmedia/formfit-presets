@@ -451,10 +451,11 @@
       "isCustom": false,
       "lastVerified": "2026-12",
       "officialUrl": "https://nta.nic.in"
-    },  {
+    },  
+    {
       "id": "neet_signature",
       "name": "NEET Signature",
-      "category": "SIGNATURE",
+      "category": "PHOTO",
       "widthPx": 413,
       "heightPx": 177,
       "minKb": 4,
@@ -469,7 +470,7 @@
     {
       "id": "neet_thumb_impression",
       "name": "NEET Fingers & Thumb Impression",
-      "category": "THUMB_IMPRESSION",
+      "category": "PHOTO",
       "widthPx": 600,
       "heightPx": 400,
       "minKb": 10,
@@ -480,6 +481,6 @@
       "isCustom": false,
       "lastVerified": "2026-12",
       "officialUrl": "https://nta.nic.in"
-    },
+    }
   ]
 }
